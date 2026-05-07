@@ -4,6 +4,6 @@ analiza 25.1
 uri, tak aby aplikacja wiedziała jakie dane wybierac
 i używa api https://api.nbp.pl/api/exchangerates/rates/a/{currencyCode.ToLower()}/?format=json
 2 _client jest polem klasy ponieważ, chodzi o to aby był przez cale działanie programu, gdyż może to obciazyc program
-3 żeby zmniejszyć literki
+3 żeby zmniejszyć literki bo adresy zapisuje się małymi literami
 4 zostanie zwrócony error z kodem 404
 5 do NbpRateResponse
